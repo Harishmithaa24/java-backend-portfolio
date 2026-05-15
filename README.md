@@ -1,1 +1,3 @@
-# java-backend-portfolio
+# Java Backend Developer
+
+Spring Boot · REST APIs · PostgreSQL
